@@ -1,0 +1,8 @@
+{
+  "name": "video-tools",
+  "description": "共有された動画（主にYouTube）のリンク／文字起こしを端的に要約し、実務で使えるポイントを抽出するスキル群。",
+  "version": "0.1.0",
+  "author": {
+    "name": "tatsukinara0411-spec"
+  }
+}

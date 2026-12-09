@@ -1,0 +1,17 @@
+{
+  "name": "tatsukinara-plugins",
+  "owner": {
+    "name": "tatsukinara0411-spec"
+  },
+  "metadata": {
+    "description": "tatsukinara0411-spec の個人用 Claude Code プラグイン置き場",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "video-tools",
+      "source": "./video-tools",
+      "description": "共有された動画を端的に要約し、実務ポイントを抽出するスキル群"
+    }
+  ]
+}
